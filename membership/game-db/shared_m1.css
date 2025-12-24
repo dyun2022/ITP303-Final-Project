@@ -1,0 +1,65 @@
+@font-face {
+    font-family: 'orbitron';
+    src: url('fonts_m1/orbitron/Orbitron-Bold.ttf');
+}
+
+@font-face {
+    font-family: 'prototype';
+    src: url('fonts_m1/prototype/Prototype.ttf');
+}
+
+#navbar,
+#navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    background-color: #A020F0;
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    box-shadow: 0px 3px 5px #1c1d20;
+    border-radius: 8px;
+}
+
+#navbar li {
+    background-color: #A020F0;
+    width: 100%;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+    position: relative;
+    margin: 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 5px 10px #3e0463b3;
+}
+
+#navbar li:hover, #active-menu {
+    background-color: #50077d;
+    transform: translateY(-5px);
+    box-shadow: 0px 4px 8px rgba(62, 4, 99, 0.7);
+}
+
+#navbar li:hover {
+    border-bottom: 3px solid #00D8FF;
+    text-shadow: 0px 0px 15px #00D8FF;
+}
+
+#navbar a {
+    color: #F1FFE7;
+    text-decoration: none;
+    font-family: "orbitron", sans-serif;
+    display: block;
+    text-align: center;
+    line-height: 50px;
+    letter-spacing: 1.0em;
+}
